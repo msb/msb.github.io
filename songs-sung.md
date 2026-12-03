@@ -673,6 +673,17 @@ title: Songs sung by Cambridge Ukulele
 
 ### Songs sung by Cambridge Ukulele on 21/12/2025
 
+- I’m Dreaming of a White Christmas – Traditional
+- Santa Claus Is Comin’ To Town - Gillespie & Coots
+- Feliz Navidad [Nuala Version] - Jose Feliciano
+- Merry Christmas Everyone – Shakin Stevens
+- Jingle Bells – J.S. Pierpont
+- Song for a Winter's Night - Gordon Lightfoot
+- Last Christmas – George Michael
+- O Come All Ye Faithful – Wade & Oakeley
+- Driving Home For Christmas
+- Rudolf The Red Nosed Reindeer - John Marks
+- Winter Wonderland - Smith & Bernard
 - I Wanna Be Like You - Louis Prima and Phil Harris
 - I Shot The Sheriff - Bob Marley
 - Hey Jude - The Beatles
