@@ -2,6 +2,33 @@
 title: Songs sung by Cambridge Ukulele
 ---
 
+### Songs sung by Cambridge Ukulele on 06/12/2026
+
+- Summer In The City - The Lovin' Spoonful
+- Proud Mary - Creedence Clearwater Revival
+- You Never Can Tell - Chuck Berry
+- I'll Be Your Baby Tonight - Bob Dylan
+- Golden Touch - Razorlight
+- Good Riddance (Time of Your Life) - Green Day
+- Half the World Away - Oasis
+- Hallelujah (abridged) - Leonard Cohen
+- Folsom Prison Blues - Johnny Cash
+- Friday I'm in Love - The Cure
+- Boxer, The - Simon and Garfunkel
+- Caught By The Fuzz - Supergrass
+- Cecilia - Simon and Garfunkel
+- Can't Stop (abridged) - Red Hot Chili Peppers
+- Ruby - Kaiser Chiefs
+- Sitting On Top Of The World - Doc Watson
+- Puff the Magic Dragon - Peter Paul & Mary
+- Sunshine On Leith - The Proclaimers
+- I'm Gonna Be (500 Miles) - The Proclaimers
+- I Predict a Riot - Kaiser Chiefs
+- You Got What It Takes - Marv Johnson
+- Make Me Smile - Steve Harley
+- California Dreaming - The Mamas And the Papas
+- What's Up - 4 Non Blondes
+
 ### Songs sung by Cambridge Ukulele on 22/11/2026
 
 - Take Me Home, Country Roads - John Denver
@@ -677,12 +704,12 @@ title: Songs sung by Cambridge Ukulele
 - Santa Claus Is Comin’ To Town - Gillespie & Coots
 - Feliz Navidad [Nuala Version] - Jose Feliciano
 - Merry Christmas Everyone – Shakin Stevens
-- Jingle Bells – J.S. Pierpont
-- Song for a Winter's Night - Gordon Lightfoot
+- Jingle Bells - Traditional
+- Song For A Winter's Night - Gordon Lightfoot
 - Last Christmas – George Michael
 - O Come All Ye Faithful – Wade & Oakeley
-- Driving Home For Christmas
-- Rudolf The Red Nosed Reindeer - John Marks
+- Driving Home For Christmas - Chris Rea
+- Rudolph The Red-nosed Reindeer - Traditional
 - Winter Wonderland - Smith & Bernard
 - I Wanna Be Like You - Louis Prima and Phil Harris
 - I Shot The Sheriff - Bob Marley
